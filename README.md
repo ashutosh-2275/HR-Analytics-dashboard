@@ -96,7 +96,5 @@ Welcome to my **HR Analytics Power BI project**! This repository provides an end
    - **Gender Filter**: Male, Female, Non-binary.  
    - **Department Filter**: Human Resources, Sales, Technology, etc.
 
-For a detailed view, refer to the **PDF report** in the `reports` folder.
-
 ---
 
