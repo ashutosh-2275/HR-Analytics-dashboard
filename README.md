@@ -9,8 +9,6 @@ Welcome to my **HR Analytics Power BI project**! This repository provides an end
 4. [Visualization & Insights](#visualization--insights)  
 5. [How to Use This Repository](#how-to-use-this-repository)  
 6. [Project Structure](#project-structure)  
-7. [Contributing](#contributing)  
-8. [License](#license)
 
 ---
 
